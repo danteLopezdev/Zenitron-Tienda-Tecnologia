@@ -1,0 +1,482 @@
+[
+  {
+    "id": 1,
+    "nombre": "Laptop Lenovo LOQ ",
+    "precio": 3500,
+    "categoria": "Computadoras",
+    "stock": 7,
+    "img": "imagenes/img_productos/id1.webp"
+  },
+  {
+    "id": 2,
+    "nombre": "Mouse Gamer",
+    "precio": 50,
+    "categoria": "Accesorios",
+    "stock": 6,
+    "img": "imagenes/img_productos/id2.webp"
+  },
+  {
+    "id": 3,
+    "nombre": "Monitor 4K",
+    "precio": 500,
+    "categoria": "Computadoras",
+    "stock": 13,
+    "img": "imagenes/img_productos/id3.webp"
+  },
+  {
+    "id": 4,
+    "nombre": "Teclado Mecánico",
+    "precio": 100,
+    "categoria": "Accesorios",
+    "stock": 14,
+    "img": "imagenes/img_productos/id4.webp"
+  },
+  {
+    "id": 5,
+    "nombre": "Samsung S24 Ultra",
+    "precio": 3200,
+    "categoria": "Celulares",
+    "stock": 130,
+    "img": "imagenes/img_productos/id5.webp"
+  },
+  {
+    "id": 6,
+    "nombre": "Audífonos Noise Cancelling",
+    "precio": 250,
+    "categoria": "Audio",
+    "stock": 136,
+    "img": "imagenes/img_productos/id6.webp"
+  },
+  {
+    "id": 7,
+    "nombre": "Laptop Lenovo Legion 5",
+    "precio": 3200,
+    "categoria": "Computadoras",
+    "stock": 140,
+    "img": "imagenes/img_productos/id7.webp"
+  },
+  {
+    "id": 8,
+    "nombre": "Cargador Carga Rápida",
+    "precio": 100,
+    "categoria": "Accesorios",
+    "stock": 160,
+    "img": "imagenes/img_productos/id8.webp"
+  },
+  {
+    "id": 9,
+    "nombre": "Parlante Bluetooth",
+    "precio": 300,
+    "categoria": "Audio",
+    "stock": 115,
+    "img": "imagenes/img_productos/id9.webp"
+  },
+  {
+    "id": 10,
+    "nombre": "Smartwatch Elite",
+    "precio": 500,
+    "categoria": "Celulares",
+    "stock": 125,
+    "img": "imagenes/img_productos/id10.webp"
+  },
+  {
+    "id": 11,
+    "nombre": "Webcam HD",
+    "precio": 250,
+    "categoria": "Accesorios",
+    "stock": 120,
+    "img": "imagenes/img_productos/id11.webp"
+  },
+  {
+    "id": 12,
+    "nombre": "Micrófono USB",
+    "precio": 150,
+    "categoria": "Audio",
+    "stock": 110,
+    "img": "imagenes/img_productos/id12.webp"
+  },
+  {
+    "id": 13,
+    "nombre": "Memoria RAM 16GB",
+    "precio": 120,
+    "categoria": "Computadoras",
+    "stock": 128,
+    "img": "imagenes/img_productos/id13.webp"
+  },
+  {
+    "id": 14,
+    "nombre": "Disco SSD 1TB",
+    "precio": 300,
+    "categoria": "Computadoras",
+    "stock": 245,
+    "img": "imagenes/img_productos/id14.webp"
+  },
+  {
+    "id": 15,
+    "nombre": "Funda para Laptop",
+    "precio": 25,
+    "categoria": "Accesorios",
+    "stock": 300,
+    "img": "imagenes/img_productos/id15.webp"
+  },
+  {
+    "id": 16,
+    "nombre": "Power Bank",
+    "precio": 45,
+    "categoria": "Celulares",
+    "stock": 140,
+    "img": "imagenes/img_productos/id16.webp"
+  },
+  {
+    "id": 17,
+    "nombre": "Barra de Sonido",
+    "precio": 180,
+    "categoria": "Audio",
+    "stock": 130,
+    "img": "imagenes/img_productos/id17.webp"
+  },
+  {
+    "id": 18,
+    "nombre": "Joystick Inalámbrico",
+    "precio": 65,
+    "categoria": "Accesorios",
+    "stock": 120,
+    "img": "imagenes/img_productos/id18.webp"
+  },
+  {
+    "id": 19,
+    "nombre": "Adaptador USB-C",
+    "precio": 15,
+    "categoria": "Accesorios",
+    "stock": 230,
+    "img": "imagenes/img_productos/id19.webp"
+  },
+  {
+    "id": 20,
+    "nombre": "iPhone 15 PRO MAX",
+    "precio": 3500,
+    "categoria": "Celulares",
+    "stock": 30,
+    "img": "imagenes/img_productos/id20.webp"
+  },
+  {
+    "id": 21,
+    "nombre": "Google Pixel 8",
+    "precio": 1850,
+    "categoria": "Celulares",
+    "stock": 130,
+    "img": "imagenes/img_productos/id21.webp"
+  },
+  {
+    "id": 22,
+    "nombre": "Xiaomi 14 Ultra",
+    "precio": 1100,
+    "categoria": "Celulares",
+    "stock": 135,
+    "img": "imagenes/img_productos/id22.webp"
+  },
+  {
+    "id": 23,
+    "nombre": "Samsung Z Fold 5",
+    "precio": 1800,
+    "categoria": "Celulares",
+    "stock": 125,
+    "img": "imagenes/img_productos/id23.webp"
+  },
+  {
+    "id": 24,
+    "nombre": "Motorola Edge 40",
+    "precio": 800,
+    "categoria": "Celulares",
+    "stock": 119,
+    "img": "imagenes/img_productos/id24.webp"
+  },
+  {
+    "id": 25,
+    "nombre": "Samsung S23 ULTRA",
+    "precio": 2650,
+    "categoria": "Celulares",
+    "stock": 128,
+    "img": "imagenes/img_productos/id25.webp"
+  },
+  {
+    "id": 26,
+    "nombre": "Honor Magic 7 Lite",
+    "precio": 800,
+    "categoria": "Celulares",
+    "stock": 115,
+    "img": "imagenes/img_productos/id26.webp"
+  },
+  {
+    "id": 27,
+    "nombre": "Redmi 13",
+    "precio": 1200,
+    "categoria": "Celulares",
+    "stock": 122,
+    "img": "imagenes/img_productos/id27.webp"
+  },
+  {
+    "id": 28,
+    "nombre": "iPhone 13",
+    "precio": 1000,
+    "categoria": "Celulares",
+    "stock": 135,
+    "img": "imagenes/img_productos/id28.webp"
+  },
+  {
+    "id": 29,
+    "nombre": "OnePlus 12",
+    "precio": 900,
+    "categoria": "Celulares",
+    "stock": 138,
+    "img": "imagenes/img_productos/id29.webp"
+  },
+  {
+    "id": 30,
+    "nombre": "POCO F5 Pro",
+    "precio": 450,
+    "categoria": "Celulares",
+    "stock": 120,
+    "img": "imagenes/img_productos/id30.webp"
+  },
+  {
+    "id": 31,
+    "nombre": "Laptop ASUS VivoBook 15",
+    "precio": 2800,
+    "categoria": "Computadoras",
+    "stock": 85,
+    "img": "imagenes/img_productos/id31.webp"
+  },
+  {
+    "id": 32,
+    "nombre": "Auriculares Gaming RGB",
+    "precio": 120,
+    "categoria": "Audio",
+    "stock": 95,
+    "img": "imagenes/img_productos/id32.webp"
+  },
+  {
+    "id": 33,
+    "nombre": "Samsung Galaxy A55",
+    "precio": 650,
+    "categoria": "Celulares",
+    "stock": 200,
+    "img": "imagenes/img_productos/id33.webp"
+  },
+  {
+    "id": 34,
+    "nombre": "Hub USB 7 Puertos",
+    "precio": 35,
+    "categoria": "Accesorios",
+    "stock": 310,
+    "img": "imagenes/img_productos/id34.webp"
+  },
+  {
+    "id": 35,
+    "nombre": "Laptop HP Pavilion 16",
+    "precio": 3100,
+    "categoria": "Computadoras",
+    "stock": 60,
+    "img": "imagenes/img_productos/id35.webp"
+  },
+  {
+    "id": 36,
+    "nombre": "iPhone 16 PRO MAX",
+    "precio": 4820,
+    "categoria": "Celulares",
+    "stock": 75,
+    "img": "imagenes/img_productos/id36.webp"
+  },
+  {
+    "id": 37,
+    "nombre": "Xiaomi Redmi Note 13 Pro",
+    "precio": 1650,
+    "categoria": "Celulares",
+    "stock": 180,
+    "img": "imagenes/img_productos/id37.webp"
+  },
+  {
+    "id": 38,
+    "nombre": "Soporte para Monitor",
+    "precio": 55,
+    "categoria": "Accesorios",
+    "stock": 145,
+    "img": "imagenes/img_productos/id38.webp"
+  },
+  {
+    "id": 39,
+    "nombre": "Laptop Dell Inspiron 15",
+    "precio": 2600,
+    "categoria": "Computadoras",
+    "stock": 70,
+    "img": "imagenes/img_productos/id39.webp"
+  },
+  {
+    "id": 40,
+    "nombre": "Redmagic 11 pro",
+    "precio": 4220,
+    "categoria": "Celulares",
+    "stock": 88,
+    "img": "imagenes/img_productos/id40.webp"
+  },
+  {
+    "id": 41,
+    "nombre": "Oppo Reno 11",
+    "precio": 870,
+    "categoria": "Celulares",
+    "stock": 112,
+    "img": "imagenes/img_productos/id41.webp"
+  },
+  {
+    "id": 42,
+    "nombre": "Pad Mouse XL",
+    "precio": 20,
+    "categoria": "Accesorios",
+    "stock": 400,
+    "img": "imagenes/img_productos/id42.webp"
+  },
+  {
+    "id": 43,
+    "nombre": "Monitor Curvo 27",
+    "precio": 750,
+    "categoria": "Computadoras",
+    "stock": 55,
+    "img": "imagenes/img_productos/id43.webp"
+  },
+  {
+    "id": 44,
+    "nombre": "Micrófono Condensador",
+    "precio": 280,
+    "categoria": "Audio",
+    "stock": 90,
+    "img": "imagenes/img_productos/id44.webp"
+  },
+  {
+    "id": 45,
+    "nombre": "Huawei Nova 12",
+    "precio": 700,
+    "categoria": "Celulares",
+    "stock": 105,
+    "img": "imagenes/img_productos/id45.webp"
+  },
+  {
+    "id": 46,
+    "nombre": "Cooler para Laptop",
+    "precio": 40,
+    "categoria": "Accesorios",
+    "stock": 220,
+    "img": "imagenes/img_productos/id46.webp"
+  },
+  {
+    "id": 47,
+    "nombre": "Memoria RAM 32GB DDR5",
+    "precio": 240,
+    "categoria": "Computadoras",
+    "stock": 98,
+    "img": "imagenes/img_productos/id47.webp"
+  },
+  {
+    "id": 48,
+    "nombre": "Soundbar Bluetooth 2.1",
+    "precio": 350,
+    "categoria": "Audio",
+    "stock": 67,
+    "img": "imagenes/img_productos/id48.webp"
+  },
+  {
+    "id": 49,
+    "nombre": "Vivo V29 Pro",
+    "precio": 820,
+    "categoria": "Celulares",
+    "stock": 95,
+    "img": "imagenes/img_productos/id49.webp"
+  },
+  {
+    "id": 50,
+    "nombre": "Teclado Inalámbrico Slim",
+    "precio": 75,
+    "categoria": "Accesorios",
+    "stock": 175,
+    "img": "imagenes/img_productos/id50.webp"
+  },
+  {
+    "id": 51,
+    "nombre": "Disco Duro Externo 2TB",
+    "precio": 280,
+    "categoria": "Computadoras",
+    "stock": 160,
+    "img": "imagenes/img_productos/id51.webp"
+  },
+  {
+    "id": 52,
+    "nombre": "Auriculares In-Ear Pro",
+    "precio": 90,
+    "categoria": "Audio",
+    "stock": 210,
+    "img": "imagenes/img_productos/id52.webp"
+  },
+  {
+    "id": 53,
+    "nombre": "Huawei Pura 70 Ultra",
+    "precio": 950,
+    "categoria": "Celulares",
+    "stock": 88,
+    "img": "imagenes/img_productos/id53.webp"
+  },
+  {
+    "id": 54,
+    "nombre": "Laptop ASUS TUF Gaming F16",
+    "precio": 5180,
+    "categoria": "Computadoras",
+    "stock": 130,
+    "img": "imagenes/img_productos/id54.webp"
+  },
+  {
+    "id": 55,
+    "nombre": "Laptop MSI Thin 15",
+    "precio": 3400,
+    "categoria": "Computadoras",
+    "stock": 45,
+    "img": "imagenes/img_productos/id55.webp"
+  },
+  {
+    "id": 56,
+    "nombre": "Parlante Portátil Resistente al Agua",
+    "precio": 130,
+    "categoria": "Audio",
+    "stock": 155,
+    "img": "imagenes/img_productos/id56.webp"
+  },
+  {
+    "id": 57,
+    "nombre": "Honor Magic 8 Lite",
+    "precio": 1700,
+    "categoria": "Celulares",
+    "stock": 100,
+    "img": "imagenes/img_productos/id57.webp"
+  },
+  {
+    "id": 58,
+    "nombre": "Silla Gamer Ergonómica",
+    "precio": 850,
+    "categoria": "Accesorios",
+    "stock": 40,
+    "img": "imagenes/img_productos/id58.webp"
+  },
+  {
+    "id": 59,
+    "nombre": "Tarjeta Gráfica RTX 4060",
+    "precio": 1800,
+    "categoria": "Computadoras",
+    "stock": 30,
+    "img": "imagenes/img_productos/id59.webp"
+  },
+  {
+    "id": 60,
+    "nombre": "Ecualizador Portátil DAC",
+    "precio": 160,
+    "categoria": "Audio",
+    "stock": 72,
+    "img": "imagenes/img_productos/id60.webp"
+  }
+]

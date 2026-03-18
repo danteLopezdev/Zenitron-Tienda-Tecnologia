@@ -1,0 +1,1409 @@
+@font-face {
+    font-family: 'Lato';
+    src: url('fonts/lato-regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Lato';
+    src: url('fonts/lato-bold.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+/* ... un @font-face por cada peso que uses */
+:root {
+  --color-header: rgb(15, 15, 16);
+  --color-secundario: #0f172a;
+  --color-acento: #3b82f6;
+  --color-texto: #ffffff;
+  --bg-footer: #1a1a1a;
+  --text-color: #e0e0e0;
+  --accent-color: #007bff;
+  --hover-color: #55aaff;
+}
+header{
+    position:fixed;
+    height:70px;
+    width:100%;
+    background-color:var(--color-header);
+    z-index:100;
+    gap:40px;
+    overflow: visible;
+    display:flex;
+    flex-flow: row nowrap;
+    justify-content:space-between;
+}
+
+.nav-header{
+    height:100%;
+    width:70%;
+    display:Flex;
+    flex-flow: row nowrap;
+    align-items:center;
+    justify-content:space-evenly;
+}
+
+.logo2{
+        display:block;
+        width: 100%; 
+        height:55px;
+}
+
+.div-logo {
+    position: relative;
+    z-index:1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50px;  
+    height: 100%;
+    margin-left:20px;
+}
+
+
+.dropdown {
+    position: relative;
+    display: inline-block;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+/* Estilo del botón "Filtrar" */
+.dropdown-btn {
+  background-color:var(--color-header);
+  color: #ffffff;
+  padding: 10px 5px;
+  border:none;
+  cursor: pointer;
+  border-radius: 4px;
+  font-weight: 900;
+  font-family: "Lato", sans-serif;
+  font-size:17px;
+}
+
+.btn-text {
+    display: inline;
+}
+
+.dropdown-content {
+    list-style: none; /* Esto elimina los puntos/viñetas */
+    padding: 0;       /* También es vital resetear el padding que el navegador pone por defecto */
+    display: none;
+    position: absolute; /* CLAVE: Flota sobre el contenido */
+    top: 100%;          /* Se posiciona justo debajo del botón filtrar */
+    left: 40px;
+    z-index: 9999;      /* Mayor al z-index del main (10) */
+    background-color: #fff;
+    min-width: 180px;
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+    border: 1px solid #eee;
+    margin: 0;          /* Evita márgenes que empujen otros elementos */
+}
+
+/* Fuerza el display block cuando tiene la clase show */
+.dropdown-content.show {
+    display: block ;
+}
+
+/* Estilo de los items */
+.dropdown-content li a {
+  color: #444;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  border-bottom: 1px solid #f1f1f1;
+}
+
+/* Hover effect */
+.dropdown-content li a:hover {
+  background-color: #f1f1f1;
+  color: #e91e63; /* Color acento tipo Rayotec */
+}
+
+/* Clase para mostrar el menú */
+.show { display: block; }
+
+.search-container {
+    position: relative;
+    width:250px;
+    align-items: center;
+    gap:10px;
+}
+
+#searchInput {
+    background-color: #2a2a2a;
+    color: rgb(255, 255, 255);
+    border: 1px solid #333;
+    padding: 10px 15px;
+    border-radius: 20px;
+    width: 250px;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+
+#searchInput::placeholder{
+    color:rgb(255,255,255);
+}
+
+#searchInput:focus {
+    border-color: #e91e63; /* El color rosa/fucsia de tu logo */
+    box-shadow: 0 0 8px rgba(233, 30, 99, 0.4);
+    width: 300px; /* Se expande un poco al escribir */
+}
+
+
+.div-carrito{
+    width:35px;
+    height:35px;
+    display:flex;
+    justify-content:Center;
+    align-content:Center;
+    padding:5px;
+    position:relative;
+}
+.btn-carrito{
+    
+    width:100%;
+    height:100%;
+    border:none;
+    background-color:rgb(14, 14, 14);
+    
+}
+.img-carrito{
+    width:100%;
+    height:100%;
+    filter:brightness(90%);
+    
+}
+
+.img-carrito:hover{
+    filter:brightness(100%);
+}
+.contador{
+    position:absolute;
+    right:0px;
+    top:0px;
+    padding:3px;
+    text-align:center;
+    background-color:rgb(204, 54, 27);
+    color: rgb(219, 210, 210);
+    border-radius:10px;
+    font-family: "Lato", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size:11px;
+    -webkit-user-select: none; /* Chrome, Safari */
+    -moz-user-select: none;    /* Firefox */
+    -ms-user-select: none;     /* Edge viejo */
+    user-select: none;         /* estándar */
+}
+
+
+@media (max-width : 750px){
+    header{
+        gap:7px;
+    }
+    .logo {   
+        display:none;
+    }
+
+    .logo2{
+        display:block;
+        width: 70%; 
+        height:30px;
+    }
+
+    .div-logo {
+        width: 60px;  
+        height: 100%;
+    }
+
+    .dropdown-btn {
+        font-size:13.5px;
+    }
+    .dropdown-content{
+        left:30px;
+    }
+    .dropdown-content li a {
+    color: #444;
+    font-size:12px;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    border-bottom: 1px solid #f1f1f1;
+    }
+
+    #searchInput {
+      width: 160px;
+      font-size:11px;
+    }
+
+    #searchInput:focus {
+        width: 170px; /* Se expande un poco al escribir */
+    }
+}
+
+@media (max-width:500px){
+    header{
+        gap:5px;
+    }
+    .nav-header{
+        width:88%;
+    }
+    .div-logo {
+        margin-left:0px;
+    }
+    .btn-text {
+        display: none; /* Oculta el texto "Filtrar por:" */
+    }
+    .icono-filtro{
+        display:inline-block;
+        font-size:19px;
+    }
+    
+    #filterBtn {
+        font-size:11.5px;
+        width: auto;
+        padding: 10px; /* Ajusta para que se vea como un cuadrado/círculo */
+    }
+    .dropdown-btn {
+        font-size:11.5px;
+    }
+
+    .search-container {
+        width:170px;
+    }
+
+}
+
+/*OJO AQUI TRABAJA CON DISEÑO INICIAL PARA MOVILES */
+.section1{
+    width:100%;
+    height:auto;
+    display:Flex;
+    flex-flow: column nowrap;
+    position:relative;
+    top:20px;
+    gap:20px;
+}
+.section1_div1 {
+    background-color: #ffffff; /* Negro profundo */
+    height: 90px; /* Limitamos la altura exacta */
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Centra el contenido verticalmente */
+    align-items: center;
+    padding: 0px 15px;
+    overflow: hidden; /* Evita que cualquier cosa se salga de los 90px */
+}
+
+.section1_div1-h1 {
+    color: #000000;
+    font-size: 1.28rem; /* Tamaño reducido para que quepa */
+    font-family: 'Inter', sans-serif;
+    font-weight: 800;
+    margin: 0;
+    line-height: 1;
+    text-transform: uppercase;
+    letter-spacing: -1px;
+}
+
+.section1_div1-h1 span {
+    color: #e63946; /* Rojo Zenitron */
+    text-shadow: 0 0 10px rgba(230, 57, 70, 0.3);
+}
+
+#typewriter {
+    border-right: 3px solid #f52435; /* El color rojo que elegiste */
+    padding-right: 5px;
+    animation: blink-caret 0.75s step-end infinite;
+}
+
+@keyframes blink-caret {
+    from, to { border-color: transparent }
+    50% { border-color: #e63946; }
+}
+
+.section1_div1-p {
+    text-align:Center;
+    color: #4b4a4a;
+    font-size: 14.5px; /* Párrafo pequeño */
+    margin: 5px 0 0 0;
+    font-weight: 400;
+    font-family: "Lato", sans-serif;
+}
+.section2_div{
+    display:Flex;
+    flex-flow: row wrap;
+}
+
+.section2_div-div1{
+    width:100%;
+    height:auto;
+}
+/* Ajuste opcional para el slider si está muy pegado */
+.carousel-container {
+    margin-top: 0 !important;
+}
+/* Estilos base (Mobile First: 100% por defecto) */
+.carousel-container {
+    width: 95%; /* 100% en celulares */
+    height: auto;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.carousel-track {
+    display: flex;
+    height: 45vh;
+    gap: 10px;
+    width: 100%; /* Ocupa el 100% del contenedor padre */
+    transition: all 0.8s ease-in-out;
+}
+
+.section_div-img {
+    min-width: 100%; /* Cada imagen ocupa todo el ancho en mobile */
+    height: 45vh;
+    object-fit: cover;
+    transition: all 1.5s ease;
+    filter: brightness(1) contrast(1.1);
+}
+
+/* Otros estilos que ya tenías */
+.carousel-indicators {
+    position:relative;
+    margin:10px 0;
+    display: flex;
+    justify-content:center;
+    gap: 10px;
+    z-index: 1001;
+}
+
+.carousel-indicator {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: #ccc;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.carousel-indicator.active {
+    background-color: #0f1010; /* Rojo como en tu ejemplo */
+}
+    
+.accordion-container {
+    padding-left:20px;
+    display: flex;
+    /* Cambiamos a column para que se apilen verticalmente */
+    flex-direction: column; 
+    /* El gap ahora funcionará correctamente entre los bloques */
+    gap: 20px; 
+    max-width: 100%;
+    margin: 20px 0px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.accordion-item {
+    /* Eliminamos height: auto para que el flujo sea controlado por el contenido */
+    width: 100%; 
+}
+
+.accordion-header {
+    display: flex;             /* Activa el modo flex */
+    justify-content: space-between; /* Empuja los elementos a los extremos */
+    align-items: center;       /* Centra verticalmente el texto y el span */
+    background-color: #131313;
+    color: white;
+    cursor: pointer;
+    padding: 18px;
+    width: 90%;               /* Recomendado usar 100% con box-sizing */
+    text-align: left;
+    border: none;
+    outline: none;
+    transition: 0.4s;
+    font-weight: bold;
+    border-bottom: 1px solid #333;
+    box-sizing: border-box; 
+}
+
+.activeAcordeon, .accordion-header:hover {
+    background-color: #2c3e50;
+}
+.accordion-header.activeAcordeon {
+    background-color: #2c3e50;
+}
+
+.mas-menos_Acordeon::after {
+    content: '+'; /* O puedes usar un icono de FontAwesome */
+    font-size: 20px;
+}
+
+.activeAcordeon .mas-menos_Acordeon::after {
+    content: '-'; /* Cambia a menos cuando está activo */
+}
+.accordion-content {
+    /* Cambiado a 100% para alinearse con el header */
+    width: 90%; 
+    padding: 0 18px;
+    background-color: white;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-out;
+    border-bottom: 1px solid #ddd;
+    box-sizing: border-box;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-out;
+}
+.accordion-content.abierto {
+    max-height: 300px; /* valor fijo alto */
+}
+.accordion-content p {
+    padding: 15px 0;
+    line-height: 1.6;
+    color: #444;
+    font-size: 11.5px;
+}
+
+.whatsapp-container {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    z-index: 999;
+}
+
+/* Mensaje de Compra */
+.whatsapp-message {
+    background-color: #ffffff;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    margin-bottom: 15px;
+    width: 250px;
+    position: relative;
+    animation: slideIn 2.5s ease-out;
+    border-left: 5px solid #25D366;
+}
+
+.whatsapp-message p {
+    font-family: "Lato", sans-serif;
+    font-size: 14px;
+    color: #333;
+    margin-top: 5px;
+}
+
+.close-btn {
+    position: absolute;
+    top: 5px;
+    right: 10px;
+    cursor: pointer;
+    font-size: 18px;
+    color: #999;
+}
+
+/* Botón de WhatsApp */
+.whatsapp-btn {
+    width: 60px;
+    height: 60px;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 35px;
+    text-decoration: none;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    transition: transform 0.3s ease;
+}
+
+.whatsapp-btn:hover {
+    transform: scale(1.1);
+    background-color: #20ba5a;
+}
+.fa-brands{
+    width:100%;
+    height:100%;
+}
+/* Animación de entrada */
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.fade-out {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+    pointer-events: none; /* Evita que el usuario interactúe mientras desaparece */
+}
+/* --- Media Query para Tablet y Desktop (Laptops/PC) --- */
+@media (min-width: 770px) {
+    .carousel-container {
+        width: 90%; /* 80% en pantallas grandes */
+    }
+
+    .section_div-img {
+        min-width: 100%; /* Sigue siendo el 100% de su padre (que ahora es el 80% de la pantalla) */
+    }
+    .section1_div1-h1 {
+        font-size: 1.8rem; /* Tamaño reducido para que quepa */
+    }
+    .section1_div1-p {
+        color: #4b4a4a;
+        font-size: 11.5px; /* Párrafo pequeño */
+        margin: 5px 0 0 0;
+        font-weight: 400;
+        font-family: "Lato", sans-serif;
+    }
+    .section2_div{
+        display:Flex;
+        flex-flow:row nowrap;
+    }
+    .section2_div-div1{
+        width:50%;
+        height:auto;
+    }
+    .carousel-container {
+        width: 90%;
+        height:68vh /* 80% en pantallas grandes */
+    }
+    .carousel-track {
+        height: 65vh;
+    }
+
+    .section_div-img {
+        height: 65vh;
+    }
+
+    .accordion-container {
+        max-width: 50%;
+    }
+
+    .accordion-content p {
+        font-size: 13px;
+    }
+}
+
+@media (max-width:500px){
+    .section1_div1-p {
+        font-size: 10px; /* Párrafo pequeño */
+    }
+    .whatsapp-container {
+    bottom: 50px;
+}
+}
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+
+body{
+    overflow-x:hidden;
+}
+.no-results {
+    text-align: center;
+    padding: 50px;
+    color: #fff;
+    font-family: 'Lato', sans-serif;
+}
+
+.no-results strong {
+    color: #e91e63; /* El color fucsia de tu logo */
+}
+
+.no-results span {
+    display: block;
+    margin-top: 10px;
+    color: #474545;
+    font-size: 0.9em;
+}
+.no-results p {
+    display: block;
+    margin-top: 10px;
+    color: #1d1c1c;
+    font-size: 0.9em;
+}
+
+main{
+    position:relative;
+    top:80px;
+    z-index:10;
+    padding-bottom:90px;
+}
+
+.section2{
+    margin-top:100px;
+}
+.main-blocked {
+    opacity: 0.6;         
+    user-select: none;    
+    transition: opacity 0.3s ease;
+}
+
+.titulo-conteiner {
+    font-family: 'Inter', sans-serif; /* O la que estés usando */
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #1a1a1a;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin: 40px 0;
+    position: relative;
+    padding-bottom: 15px;
+}
+
+.titulo-conteiner::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 4px;
+    background-color: #007bff; /* Cambia al color principal de Zenitron */
+    border-radius: 2px;
+}
+.btn-ver-mas{
+    display:block;
+    margin:40px auto;
+    padding:14px 20px;
+    font-size:14px;
+    font-weight:600;
+    color:white;
+    background:linear-gradient(135deg,#213c96,#4638b1);
+    border:none;
+    border-radius:30px;
+    font-family: "Lato", sans-serif;
+    cursor:pointer;
+    transition:all .3s ease;
+
+    box-shadow:0 8px 20px rgba(0,0,0,0.2);
+}
+
+.btn-ver-mas:hover{
+    transform:translateY(-3px);
+    box-shadow:0 12px 25px rgba(0,0,0,0.3);
+}
+
+.btn-ver-mas:active{
+    transform:scale(.96);
+}
+
+.conteiner{
+    margin-top:0px;
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px , 198px));
+    gap:80px 50px;
+    list-style:none;
+    justify-content:Center;
+    padding:70px 100px;
+    padding-bottom:30px;
+    padding-top:10px;
+}
+
+.item-producto{
+    width:auto;
+    height:auto;
+}
+.item-producto.active {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: aparecer 0.6s ease forwards; /* Bajé un poco el tiempo a 0.6s para que sea más fluido */
+}
+
+@keyframes aparecer {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.item-producto h3{
+    font-size:13.5px;
+    font-family: "Lato", sans-serif;
+    font-weight: 700;
+    font-style: normal
+}
+.item-producto p{
+    font-size:13.5px;
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.item-producto img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.cantidad-controls{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #fffefe; /* Gris oscuro para resaltar del fondo negro */
+    border-radius: 8px;
+    height:30px;
+    overflow: hidden;
+    width: fit-content;
+    border: 1px solid #444;
+    margin: 10px 0;
+}
+.cantidad-controls button {
+    background-color: #ffffff;
+    color: rgb(0, 0, 0);
+    border: none;
+    width: 25px;
+    height: 100%;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+.cantidad-controls button:hover{
+    background-color: #b5b2b2;
+}
+
+
+/* El número central */
+.cantidad-input {
+  width: 45px;
+  height: 100%;
+  text-align: center;
+  border: none;
+  background-color: transparent;
+  color: rgb(0, 0, 0);
+  font-size: 13px;
+  font-family: sans-serif;
+  outline: none;
+}
+
+.input-numero::-webkit-outer-spin-button,
+.input-numero::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.agregar-carrito{
+    border-radius:7px;
+    padding:10px 20px;
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    background-color:rgb(218, 166, 115);
+    border:none;
+}
+/* Overlay opcional para oscurecer el fondo */
+.overlay-modal {
+    display:none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 99999;
+}
+
+.modal1 {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    z-index: 100000;
+    width: 90%;
+    max-width: 400px;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Botón de cerrar (X) */
+.equis-modal {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    background: none;
+    border: none;
+    font-size: 1.2rem;
+    cursor: pointer;
+    color: #888;
+    transition: color 0.3s;
+}
+
+.equis-modal:hover {
+    color: #333;
+}
+
+/* Texto del mensaje */
+.modal1 p {
+    font-size: 1.1rem;
+    color: #333;
+    margin: 1.5rem 0;
+    line-height: 1.5;
+}
+
+/* Botón de acción */
+.button-continuar-compra {
+    background-color: #2c3e50; /* Un tono oscuro y serio */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.button-continuar-compra:hover {
+    background-color: #34495e;
+    transform: scale(1.02);
+}
+
+.pantallaCarrito {
+    position: fixed;   /* 👈 clave */
+    inset: 0;          /* top:0 right:0 bottom:0 left:0 */
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0,0,0,0.4); /* opcional pero recomendado */
+    z-index: 10000;
+    display: none;     /* oculto por defecto */
+}
+
+.pantallaCarrito.activo {
+    display: block;
+}
+.carrito{
+    display:none;
+    opacity: 0;
+    visibility: hidden;
+}
+
+.carrito.active{
+    opacity: 1;
+    visibility: visible;
+    transition: opacity 0.5s ease;
+    width:310px;
+    display:flex;
+    flex-flow:column;
+    align-items:flex-start;
+    justify-content:flex-start;
+    gap:10px;
+    position:fixed;
+    height:100%;
+    padding:0;
+    top:0px;
+    right:0px;
+    background-color:#fefdfd;
+    overflow-y:scroll;
+    list-style:none;
+    padding-top:50px;
+}
+.equis {
+    background: transparent; 
+    background-color: rgb(187, 63, 63);
+    font-weight:500;
+    color:rgb(0, 0, 0);
+    border: none;
+    font-size: 25px;
+    font-family: "Lato", sans-serif;
+    cursor: pointer;
+    padding: 5px;
+    transition: all 0.3s ease;
+    position: absolute;
+    top: 0px;
+    left:0;
+}
+
+.botones-carrito{
+    display:Flex;
+    flex-flow:row nowrap;
+    width:80%;
+    height:auto;
+    justify-content:space-between;
+    align-items:center;
+}
+.controles-cantidad {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 10px 0;
+    margin-left:20px;
+}
+
+/* Estilo general para botones + y - */
+.btn-menosCarrito, .btn-masCarrito {
+    width: 35px;
+    height: 35px;
+    border: 1px solid #ccc;
+    background-color: #f8f9fa;
+    color: #333;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: all 0.2s ease-in-out;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Efecto al pasar el mouse */
+.btn-menosCarrito:hover, .btn-masCarrito:hover {
+    background-color: #e2e6ea;
+    border-color: #adb5bd;
+    transform: scale(1.05); /* Pequeño zoom */
+}
+
+/* Color específico para sumar (un toque verde o azul) */
+.btn-masCarrito:hover {
+    color: #28a745;
+    border-color: #28a745;
+}
+
+/* Color específico para restar (un toque rojo) */
+.btn-menosCarrito:hover {
+    color: #dc3545;
+    border-color: #dc3545;
+}
+
+.btn-eliminar {
+    background-color: #ff4d4d; 
+    color: white;
+    border: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 18px; /* Un poco de padding suele verse mejor que 0 total */
+    height: fit-content;
+    margin: 5px 5px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 12.5px;
+    font-weight: 600;
+    font-family: "Lato", sans-serif;
+    transition: all 0.3s ease;
+    width: fit-content;
+}
+
+.btn-eliminar:hover {
+    background-color: #cc0000; 
+    transform: scale(1.05); 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.btn-eliminar:active {
+    transform: scale(0.95); 
+}
+
+.item-carrito{
+    display:grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items:Center;
+}
+
+.carrito.active h4{
+    font-family: "Lato", sans-serif;
+    font-weight: 600;
+    width:100%;
+    font-size:18px;
+    color:#161515;
+    font-style: normal;
+    text-align:Center;
+}
+
+.carrito.active  p{
+    margin-left:15px;
+    font-size:14px;
+    font-weight: 500;
+    color:#111111;
+    font-family: "Lato", sans-serif;
+}
+.active > li > .item-carrito > .infoProducto > h3{
+    font-family: "Lato", sans-serif;
+    font-weight: 600;
+    width:100%;
+    font-size:13.5px;
+    color:#161515;
+    font-style: normal;
+}
+.carrito.active > li > .item-carrito > .infoProducto > p{
+    width:90%;
+    padding-left:0px;
+    padding-right: 0px;
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+    color:#161515;
+    font-size:12.5px;
+}
+.carrito.active li{
+    width:100%;
+    padding-left:20px;
+    border-bottom: 1px solid #333; 
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+   
+}
+
+.carrito.active .item-carrito{
+    width:100%;
+    padding-bottom:10px;
+}
+.carrito.active > div > p{
+    margin-left:10px;
+    font-size:13px;
+    font-weight: 600;
+    color:#111111;
+    font-family: "Lato", sans-serif;
+}
+.div-imgProductoCarrito{
+    margin-left:20px;
+    display:flex;
+    width:70px;
+    height:70px;
+}
+.imgProductoCarrito{
+    width:100%;
+    height:100%;
+}
+.btn-comprar {
+    background-color: #28a745; /* Verde éxito */
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    margin: 10px auto;
+    width: 80%; /* Que ocupe todo el ancho del carrito */
+    transition: background-color 0.3s ease, transform 0.2s;
+}
+
+.btn-comprar:hover {
+    background-color: #218838;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(40, 167, 69, 0.3);
+}
+
+.btn-comprar:active {
+    transform: translateY(0);
+}
+@media (max-width:750px){
+    .conteiner{
+        grid-template-columns: repeat(auto-fit, minmax(100px , 118px));
+        padding:30px 60px;
+        gap: 60px 40px;
+    }
+
+    .item-producto img{
+        width:100%;
+        height:100px;
+    }
+    .cantidad-controls{
+        height:20px;
+        width: 80px;
+    }
+    .item-producto h3, .item-producto p{
+        font-size:12px;
+    }
+    .agregar-carrito{
+        padding:5px 10px;
+        font-size:12px; 
+    }
+
+}
+
+@media (max-width: 490px){
+    .titulo-conteiner {
+    font-size: 1.5rem;
+    margin: 10px 0;
+
+    }
+    #filtro-categoria{
+        width:200px;
+        height:21px;
+        font-size:11px;
+    }
+    .conteiner{
+        display:grid;
+        grid-template-columns: repeat(auto-fit, minmax(60px , 78px));
+        gap:30px 20px;
+        padding: 30px 25px;
+        padding-top:0px;
+    
+    }
+    
+    .item-producto h3, .item-producto p{
+        font-size:10px;
+    }
+
+    .agregar-carrito{
+        padding:2px 10px;
+        font-size:10px; 
+    }
+    .equis{
+        font-size:20px;
+    }
+    .div-imgProductoCarrito{
+        width:60px;
+        height:60px;
+    }
+    .carrito.active{
+        width:240px;
+    }
+    .carrito.active h4{
+        font-size:15px;
+    }
+    .carrito.active > li > .item-carrito > .infoProducto > p{
+        font-size:11px;
+        padding-left:0px;
+    }
+    .carrito.active > li > .item-carrito > .infoProducto > p{
+        font-size:12px;
+    }
+    .carrito.active div p{
+        font-size:12px;
+    }
+    .btn-comprar {
+        position:relative;
+        bottom:8px;
+        padding: 8px 20px;
+        font-size: 0.7rem;
+        margin : 5px auto;
+    }
+}
+.main-footer {
+    margin-top:90px;
+    background-color: var(--bg-footer);
+    color: var(--text-color);
+    padding: 40px 20px 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 30px;
+}
+
+/* Secciones individuales */
+.main-footer section {
+    flex: 1 1 250px; /* Crece, se encoge y tiene un base de 250px */
+    min-width: 200px;
+    height:auto;
+
+}
+
+.main-footer h2 {
+    color: #fff;
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+    border-bottom: 2px solid var(--accent-color);
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* Enlaces y Navegación */
+.main-footer ul {
+    list-style: none;
+    padding: 0;
+}
+
+.main-footer ul li {
+    margin-bottom: 10px;
+}
+
+.main-footer a {
+    color: var(--text-color);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.main-footer a:hover {
+    color: var(--accent-color);
+}
+
+/* Imagen del Libro de Reclamaciones */
+.img-libroReclamaciones {
+    max-width: 150px;
+    height: auto;
+    margin-top: 15px;
+    border-radius: 4px;
+    filter: grayscale(30%);
+    transition: filter 0.3s;
+}
+
+.img-libroReclamaciones:hover {
+    filter: grayscale(0%);
+}
+
+/* Mapa */
+address {
+    font-style: normal;
+    line-height: 1.6;
+}
+
+.mapa {
+    margin-top: 10px;
+    border-radius: 8px;
+    width: 100%; /* Para que sea responsive dentro de su contenedor */
+    max-width: 300px;
+}
+
+/* Barra inferior de Copyright */
+.footer-bottom {
+    width: 100%;
+    text-align: center;
+    border-top: 1px solid #333;
+    margin-top: 30px;
+    padding-top: 20px;
+    font-size: 0.9rem;
+}
+
+.footer-bottom a {
+    position:Relative;
+    z-index:9999;
+    font-weight: bold;
+    color: var(--accent-color);
+    display: inline-block;
+    padding: 5px; /* Aumenta el área de clic sin afectar visualmente demasiado */
+}
+
+/* Media Query para pantallas pequeñas (Móviles) */
+@media (max-width: 600px) {
+    .main-footer {
+        text-align: center;
+        gap: 20px;
+    }
+
+    .main-footer h2 {
+        display: block;
+        width: fit-content;
+        margin: 0 auto 15px;
+        font-size:13px;
+    }
+    .footer-bottom {
+        width: 100%;
+        text-align: center;
+        border-top: 1px solid #333;
+        margin-top: 10px;
+        padding-top: 20px;
+        font-size: 0.9rem;
+    }
+    .envios-garantias p{
+        font-size:12px;
+    }
+
+    .somos-servicios > nav > ul > li > a{
+        font-size:12px;
+    }
+    .direccion address{
+        font-size:12px;
+    }
+    .contactanos p{
+        font-size:12px;
+    }
+
+    .mapa {
+        max-width: 100%;
+    }
+}
+#notificacion-carrito{
+    position: fixed;
+    top: 90px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 9999;
+    display: flex;
+    justify-content: center;
+}
+
+.toast{
+    background: linear-gradient(135deg,#1e1e1e,#2c2c2c);
+    color: white;
+    padding: 16px 28px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight:700;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    border-left: 5px solid #e35310;
+    font-family: "Lato", sans-serif;
+    animation: aparecerToast 0.35s ease;
+}
+
+/* animación SOLO vertical */
+@keyframes aparecerToast{
+    from{
+        opacity:0;
+        transform: translateY(-20px);
+    }
+    to{
+        opacity:1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width:550px){
+    .toast{
+    font-size: 12px;
+    }
+}
+#loader-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background-color: #ffffff; /* O el color de fondo de tu tienda */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999; /* Para que esté por encima de todo */
+    transition: opacity 0.5s ease;
+}
+
+#loader-logo {
+    height:110px;
+    width: 100px; /* Ajusta según tu logo */
+    animation: pulse 1.5s infinite ease-in-out;
+}
+
+@keyframes pulse {
+    0% { transform: scale(0.9); opacity: 0.7; }
+    50% { transform: scale(1.1); opacity: 1; }
+    100% { transform: scale(0.9); opacity: 0.7; }
+}
+
+.loader-content {
+    text-align: center; /* Alinea el logo y el texto al centro */
+}
+
+.loader-text {
+    margin-top: 20px;
+    font-family: 'Inter', sans-serif; /* O la fuente que uses en tu tienda */
+    font-weight: 600;
+    font-size: 1.2rem;
+    color: #333; /* O un tono gris oscuro/tecnológico */
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    opacity: 0;
+    animation: fadeInText 2s forwards; /* Aparece suavemente */
+}
+
+@keyframes fadeInText {
+    0% { opacity: 0; transform: translateY(10px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
